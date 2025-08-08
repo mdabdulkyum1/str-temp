@@ -156,3 +156,8 @@ public/uploads
 
 .codegpt
 .qodo
+
+# Service account and sensitive config files
+src/config/serviceAccount.ts
+serviceAccount.json
+serviceAccountKey.json
